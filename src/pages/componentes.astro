@@ -1,0 +1,78 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Saludo from '../components/Saludo.astro';
+const nombre =
+---
+
+<BaseLayout title="Componentes">
+
+<h1 class="text-3xl font-bold">Componentes en Astro</h1>
+
+<p class="mt-4">
+Los componentes son bloques reutilizables que permiten organizar mejor el código y facilitar el mantenimiento del proyecto.
+</p>
+
+<h2 class="text-2xl font-semibold mt-6">¿Qué es un componente?</h2>
+
+<p>
+Un componente es un archivo que contiene HTML, lógica y estilos, y puede reutilizarse en diferentes partes del sitio web.
+</p>
+
+<h2 class="text-2xl font-semibold mt-6">Ejemplo básico</h2>
+
+<pre>
+---
+// Definición de variable
+const nombre = "David";
+---
+
+<h1>Hola {nombre}</h1>
+</pre>
+
+<h2 class="text-2xl font-semibold mt-6">Crear un componente</h2>
+
+<p>
+Crea un archivo en la carpeta <strong>components</strong>:
+</p>
+
+<pre>
+src/components/Saludo.astro
+</pre>
+
+<pre>
+---
+// props
+const { nombre } = Astro.props;
+---
+
+<h2>Hola {nombre}</h2>
+</pre>
+
+<h2 class="text-2xl font-semibold mt-6">Usar un componente</h2>
+
+<pre>
+---
+import Saludo from '../components/Saludo.astro';
+---
+
+<Saludo nombre="Santiago" />
+</pre>
+
+<h2 class="text-2xl font-semibold mt-6">Ventajas</h2>
+
+<ul class="list-disc ml-6 mt-2">
+  <li>Reutilización de código</li>
+  <li>Organización del proyecto</li>
+  <li>Facilidad de mantenimiento</li>
+  <li>Separación de responsabilidades</li>
+</ul>
+
+<h2 class="text-2xl font-semibold mt-6">Buenas prácticas</h2>
+
+<ul class="list-disc ml-6 mt-2">
+  <li>Usar nombres claros</li>
+  <li>Dividir en componentes pequeños</li>
+  <li>Evitar duplicar código</li>
+</ul>
+
+</BaseLayout>

@@ -1,0 +1,71 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Tailwind CSS">
+
+<h1 class="text-3xl font-bold">Tailwind CSS</h1>
+
+<p class="mt-4">
+Tailwind CSS es un framework de CSS basado en utilidades que permite diseñar interfaces rápidamente usando clases predefinidas.
+</p>
+
+<h2 class="text-2xl font-semibold mt-6">¿Cómo funciona?</h2>
+
+<p>
+En lugar de escribir CSS personalizado, se usan clases directamente en el HTML.
+</p>
+
+<pre>
+<h1 class="text-3xl text-blue-500 font-bold">
+Hola mundo
+</h1>
+</pre>
+
+<h2 class="text-2xl font-semibold mt-6">Colores</h2>
+
+<pre>
+<p class="text-red-500">Texto rojo</p>
+<p class="text-green-500">Texto verde</p>
+<p class="bg-blue-500 text-white">Fondo azul</p>
+</pre>
+
+<h2 class="text-2xl font-semibold mt-6">Espaciado</h2>
+
+<pre>
+<div class="p-4 m-4 bg-gray-200">
+Caja con padding y margin
+</div>
+</pre>
+
+<h2 class="text-2xl font-semibold mt-6">Flexbox</h2>
+
+<pre>
+<div class="flex gap-4">
+  <div class="bg-blue-500 text-white p-2">1</div>
+  <div class="bg-blue-500 text-white p-2">2</div>
+</div>
+</pre>
+
+<h2 class="text-2xl font-semibold mt-6">Botones</h2>
+
+<button class="bg-blue-500 hover:bg-blue-700 text-white px-4 py-2 rounded mt-4">
+Botón Tailwind
+</button>
+
+<h2 class="text-2xl font-semibold mt-6">Ventajas</h2>
+
+<ul class="list-disc ml-6 mt-2">
+  <li>Desarrollo rápido</li>
+  <li>No necesitas escribir mucho CSS</li>
+  <li>Diseño consistente</li>
+  <li>Altamente personalizable</li>
+</ul>
+
+<h2 class="text-2xl font-semibold mt-6">Conclusión</h2>
+
+<p>
+Tailwind CSS facilita la creación de interfaces modernas de manera rápida y eficiente.
+</p>
+
+</BaseLayout>

@@ -1,0 +1,90 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Instalación">
+
+<h1 class="text-3xl font-bold">Instalación de Astro + Tailwind</h1>
+
+<p class="mt-4">
+En esta sección aprenderás cómo instalar y configurar un proyecto con Astro y Tailwind CSS en Linux.
+</p>
+
+<h2 class="text-2xl font-semibold mt-6">Requisitos previos</h2>
+
+<ul class="list-disc ml-6 mt-2">
+  <li>Node.js (versión 18 o superior)</li>
+  <li>npm o gestor de paquetes</li>
+  <li>Sistema operativo Linux (Ubuntu recomendado)</li>
+</ul>
+
+<h2 class="text-2xl font-semibold mt-6">Instalación de Node.js</h2>
+
+<p>Ejecuta los siguientes comandos en la terminal:</p>
+
+<pre>
+sudo apt update
+sudo apt install nodejs npm -y
+node -v
+npm -v
+</pre>
+
+<h2 class="text-2xl font-semibold mt-6">Crear proyecto Astro</h2>
+
+<p>Para crear un nuevo proyecto, usa:</p>
+
+<pre>
+npm create astro@latest
+</pre>
+
+<p>Configura el proyecto con las siguientes opciones:</p>
+
+<ul class="list-disc ml-6 mt-2">
+  <li>Nombre del proyecto: manual-astro</li>
+  <li>Plantilla: Empty</li>
+  <li>Instalar dependencias: Sí</li>
+</ul>
+
+<h2 class="text-2xl font-semibold mt-6">Ejecutar el proyecto</h2>
+
+<pre>
+cd manual-astro
+npm run dev
+</pre>
+
+<p>Luego abre en el navegador:</p>
+
+<pre>
+http://localhost:4321
+</pre>
+
+<h2 class="text-2xl font-semibold mt-6">Instalar Tailwind CSS</h2>
+
+<p>Astro permite instalar Tailwind fácilmente:</p>
+
+<pre>
+npx astro add tailwind
+</pre>
+
+<p>Esto configurará automáticamente Tailwind en tu proyecto.</p>
+
+<h2 class="text-2xl font-semibold mt-6">Estructura del proyecto</h2>
+
+<pre>
+manual-astro/
+├── public/
+├── src/
+│   ├── layouts/
+│   ├── pages/
+│   └── styles/
+├── astro.config.mjs
+├── tailwind.config.cjs
+</pre>
+
+<h2 class="text-2xl font-semibold mt-6">Conclusión</h2>
+
+<p>
+Con estos pasos ya tendrás un entorno listo para desarrollar sitios web modernos con Astro y Tailwind CSS.
+</p>
+
+</BaseLayout>

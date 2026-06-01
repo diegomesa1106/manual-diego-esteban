@@ -1,0 +1,75 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Inicio">
+
+<section class="text-center mt-10">
+
+  <h1 class="text-5xl font-bold text-gray-900">
+    Manual Técnico
+  </h1>
+
+  <h2 class="text-3xl font-semibold text-blue-600 mt-2">
+    Astro + Tailwind CSS
+  </h2>
+
+  <p class="mt-6 text-lg text-gray-600 max-w-2xl mx-auto">
+    Aprende a crear sitios web modernos, rápidos y escalables utilizando Astro y Tailwind CSS. 
+    Este manual te guiará desde la instalación hasta el uso de componentes y estilos avanzados.
+  </p>
+
+</section>
+
+<!-- SECCIÓN DE TARJETAS -->
+<section class="grid md:grid-cols-3 gap-6 mt-12">
+
+  <a href="/instalacion" class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+    <h3 class="text-xl font-bold text-blue-600">🚀 Instalación</h3>
+    <p class="mt-2 text-gray-600">
+      Aprende a configurar tu entorno en Linux y crear tu primer proyecto Astro.
+    </p>
+  </a>
+
+  <a href="/componentes" class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+    <h3 class="text-xl font-bold text-blue-600">🧩 Componentes</h3>
+    <p class="mt-2 text-gray-600">
+      Descubre cómo reutilizar código con componentes en Astro.
+    </p>
+  </a>
+
+  <a href="/tailwind" class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+    <h3 class="text-xl font-bold text-blue-600">🎨 Tailwind</h3>
+    <p class="mt-2 text-gray-600">
+      Domina el uso de clases utilitarias para crear diseños modernos.
+    </p>
+  </a>
+
+</section>
+
+<!-- SECCIÓN EXTRA -->
+<section class="mt-16 text-center">
+
+  <h2 class="text-2xl font-semibold">
+    ¿Qué aprenderás?
+  </h2>
+
+  <div class="mt-6 flex flex-col md:flex-row justify-center gap-6">
+
+    <div class="bg-gray-100 p-4 rounded-lg">
+      ⚡ Desarrollo rápido
+    </div>
+
+    <div class="bg-gray-100 p-4 rounded-lg">
+      🎯 Buenas prácticas
+    </div>
+
+    <div class="bg-gray-100 p-4 rounded-lg">
+      📱 Diseño responsive
+    </div>
+
+  </div>
+
+</section>
+
+</BaseLayout>
